@@ -4,6 +4,18 @@ Match Of The Day is the football management game that Zeppelin Premier published
 
 You are the new manager of a club in Division 4. You choose the team, look after the players with your physio and trainer, send out the scout, buy and sell, and watch the highlights of your match on television.
 
+<img src="docs/screenshots/office.png" width="256" height="192" alt="The physio behind his desk in the office"> <img src="docs/screenshots/desk.png" width="256" height="192" alt="The diary of a day, and the twelve icons of the desk"> <img src="docs/screenshots/highlights.png" width="256" height="192" alt="The highlights: an attack on half a pitch, with the score">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Match Of The Day Enhancer](https://spun.nextbestnetwork.com/catalogue/oyw7za). On a Next with SPUN:
+
+```
+.spun get oyw7za
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/oyw7za/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/match_of_the_day](https://www.stalepixels.com/dev/spooge/match_of_the_day/).
+
 ## What you need
 
 - A ZX Spectrum Next.
