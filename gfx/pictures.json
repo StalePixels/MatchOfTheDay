@@ -1,0 +1,65 @@
+{
+ "regions": [
+  {"name": "main", "page": 48, "first": "0x5FB4", "pieces": [{"file": 1, "offset": 25984, "length": 3456}, {"file": 1, "offset": 29696, "length": 4608}, {"file": 1, "offset": 34560, "length": 4608}, {"file": 1, "offset": 39424, "length": 4608}, {"file": 1, "offset": 44288, "length": 4608}, {"file": 1, "offset": 49152, "length": 4608}, {"file": 1, "offset": 54016, "length": 4608}, {"file": 1, "offset": 58880, "length": 4608}, {"file": 1, "offset": 63744, "length": 4608}, {"file": 1, "offset": 68608, "length": 716}]},
+  {"name": "high", "page": 54, "first": "0xC000", "pieces": [{"file": 1, "offset": 8576, "length": 1408}, {"file": 1, "offset": 10240, "length": 4608}, {"file": 1, "offset": 15104, "length": 4608}, {"file": 1, "offset": 19968, "length": 3476}]}
+ ],
+ "groups": [
+  {"name": "main", "region": "main", "page": 56, "pages": 4, "pictures": ["icon", "pointer", "face", "picture", "mark"]},
+  {"name": "high", "region": "high", "page": 60, "pages": 1, "pictures": ["player", "talk"]}
+ ],
+ "sets": [
+  {"name": "common", "first": 0, "count": 96},
+  {"name": "icons", "first": 128, "count": 96},
+  {"name": "kit", "first": 96, "count": 64},
+  {"name": "office", "first": 96, "count": 160},
+  {"name": "studio", "first": 96, "count": 160},
+  {"name": "pitch", "first": 96, "count": 160}
+ ],
+ "pictures": [
+  {"id": "icon/empty", "region": "main", "address": "0xF1DD", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/selection", "region": "main", "address": "0xF26D", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/physio", "region": "main", "address": "0xF2FD", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/transfers", "region": "main", "address": "0xF38D", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/trainer", "region": "main", "address": "0xF41D", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/scout", "region": "main", "address": "0xF4AD", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/matches", "region": "main", "address": "0xF53D", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/cash", "region": "main", "address": "0xF5CD", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/table", "region": "main", "address": "0xF65D", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/fixtures", "region": "main", "address": "0xF6ED", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/save", "region": "main", "address": "0xF77D", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/highlights", "region": "main", "address": "0xF80D", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/match", "region": "main", "address": "0xF89D", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "icon/news", "region": "main", "address": "0xF92D", "kind": "bitmap", "width_bytes": 4, "height": 32, "sets": ["icons"]},
+  {"id": "pointer/p0", "region": "main", "address": "0xF9BD", "kind": "bitmap", "width_bytes": 4, "height": 16, "sets": ["common"]},
+  {"id": "pointer/p1", "region": "main", "address": "0xF9FD", "kind": "bitmap", "width_bytes": 4, "height": 16, "sets": ["common"]},
+  {"id": "pointer/p2", "region": "main", "address": "0xFA3D", "kind": "bitmap", "width_bytes": 4, "height": 16, "sets": ["common"]},
+  {"id": "pointer/p3", "region": "main", "address": "0xFA7D", "kind": "bitmap", "width_bytes": 4, "height": 16, "sets": ["common"]},
+  {"id": "pointer/p4", "region": "main", "address": "0xFABD", "kind": "bitmap", "width_bytes": 4, "height": 16, "sets": ["common"]},
+  {"id": "pointer/p5", "region": "main", "address": "0xFAFD", "kind": "bitmap", "width_bytes": 4, "height": 16, "sets": ["common"]},
+  {"id": "pointer/p6", "region": "main", "address": "0xFB3D", "kind": "bitmap", "width_bytes": 4, "height": 16, "sets": ["common"]},
+  {"id": "pointer/p7", "region": "main", "address": "0xFB7D", "kind": "bitmap", "width_bytes": 4, "height": 16, "sets": ["common"]},
+  {"id": "face/hair", "region": "main", "address": "0xFBBD", "kind": "font", "width_bytes": 5, "height": 17, "sets": ["common"], "count": 6},
+  {"id": "face/eyes", "region": "main", "address": "0xFDBB", "kind": "font", "width_bytes": 5, "height": 7, "sets": ["common"], "count": 7},
+  {"id": "face/chin", "region": "main", "address": "0xFEB0", "kind": "font", "width_bytes": 5, "height": 16, "sets": ["common"], "count": 4},
+  {"id": "face/nose", "region": "main", "address": "0xFFF0", "kind": "font", "width_bytes": 1, "height": 4, "sets": ["common"], "count": 4},
+  {"id": "face/mouth", "region": "main", "address": "0xDE08", "kind": "font", "width_bytes": 1, "height": 3, "sets": ["common"], "count": 4},
+  {"id": "picture/toy", "region": "main", "address": "0xDDA7", "kind": "font", "width_bytes": 1, "height": 9, "sets": ["office"], "count": 6},
+  {"id": "picture/screen", "region": "main", "address": "0xDDDD", "kind": "font", "width_bytes": 1, "height": 5, "sets": ["office"], "count": 5},
+  {"id": "mark/cross", "region": "main", "address": "0xDDF8", "kind": "bitmap", "width_bytes": 1, "height": 8, "sets": ["common"]},
+  {"id": "mark/ball", "region": "main", "address": "0xDE00", "kind": "bitmap", "width_bytes": 1, "height": 8, "sets": ["common"]},
+  {"id": "player/way0", "region": "high", "address": "0xCE8E", "kind": "font", "width_bytes": 2, "height": 10, "sets": ["kit"], "count": 2},
+  {"id": "player/way1", "region": "high", "address": "0xCEB6", "kind": "font", "width_bytes": 2, "height": 10, "sets": ["kit"], "count": 2},
+  {"id": "player/way2", "region": "high", "address": "0xCEDE", "kind": "font", "width_bytes": 2, "height": 10, "sets": ["kit"], "count": 2},
+  {"id": "player/way3", "region": "high", "address": "0xCF06", "kind": "font", "width_bytes": 2, "height": 10, "sets": ["kit"], "count": 2},
+  {"id": "player/way4", "region": "high", "address": "0xCF2E", "kind": "font", "width_bytes": 2, "height": 10, "sets": ["kit"], "count": 2},
+  {"id": "player/way5", "region": "high", "address": "0xCF56", "kind": "font", "width_bytes": 2, "height": 10, "sets": ["kit"], "count": 2},
+  {"id": "player/way6", "region": "high", "address": "0xCF7E", "kind": "font", "width_bytes": 2, "height": 10, "sets": ["kit"], "count": 2},
+  {"id": "player/way7", "region": "high", "address": "0xCFA6", "kind": "font", "width_bytes": 2, "height": 10, "sets": ["kit"], "count": 2},
+  {"id": "player/ball", "region": "high", "address": "0xCFCE", "kind": "bitmap", "width_bytes": 2, "height": 10, "sets": ["kit"]},
+  {"id": "talk/guest", "region": "high", "address": "0xDFCB", "kind": "font", "width_bytes": 1, "height": 4, "sets": ["studio"], "count": 3},
+  {"id": "talk/host", "region": "high", "address": "0xDFD7", "kind": "font", "width_bytes": 1, "height": 4, "sets": ["studio"], "count": 3}
+ ],
+ "data": [
+
+ ]
+}
